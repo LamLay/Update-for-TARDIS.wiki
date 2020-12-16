@@ -2,11 +2,14 @@ Welcome to the Update-for-TARDIS wiki!
 
 A Tool for Approximating Radiotherapy Delivery via Informed Simulation (TARDIS)
 
+Note: Currently the machine learning models that use Bootstrap Aggregation (Bagging) are too big to be uploaded on GitHub. 
+      I will upload them later. 
+
 Tutorial:
 
-Download tool.py and the models.
+Download tool.py and the models. Make sure that the models and the tool.py are in the same folder. 
 Open the tool.py with Python platform and run the script.
-At GUI, open desired DICOM-RT plan by clicking "Open" button.
+At GUI, open desired DICOM-RT plan by clicking "Open" button.uplo
 Decide what type of MLC errors you want to predict. The tool can predict 3 types of MLC errors:
 + Delivery error at the machine
 + Conversion error from DICOM-RT to deliverable trajectory
